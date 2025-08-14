@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Frontend Mentor | Product list with cart</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <div class="product-page">
+      <div class="product-list">
+        <h1>Desserts</h1>
+        <div id="all-products" class="products">
+          <!-- Product 1 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-waffle-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Waffle</p>
+              <p class="title">Waffle With Berries</p>
+              <p class="price">$6.50</p>
+            </div>
+          </div>
+          <!-- Product 2 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-creme-brulee-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Crème Brûlée</p>
+              <p class="title">Vanilla Bean Crème Brûlée</p>
+              <p class="price">$7.00</p>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-macaron-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Macaron</p>
+              <p class="title">Macaron Mix of Five</p>
+              <p class="price">$8.00</p>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-tiramisu-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart</button
+              ><button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Tiramisu</p>
+              <p class="title">Classic Tiramisu</p>
+              <p class="price">$5.50</p>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-baklava-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Baklava</p>
+              <p class="title">Pistachio Baklava</p>
+              <p class="price">$4.0</p>
+            </div>
+          </div>
+          <!-- Product 6 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-meringue-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Pie</p>
+              <p class="title">Lemon Meringue Pie</p>
+              <p class="price">$5.00</p>
+            </div>
+          </div>
+          <!-- Product 7 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-cake-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Cake</p>
+              <p class="title">Red Velvet Cake</p>
+              <p class="price">$4.50</p>
+            </div>
+          </div>
+          <!-- Product 8 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-brownie-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Brownie</p>
+              <p class="title">Falted Caramel Brownie</p>
+              <p class="price">$5.50</p>
+            </div>
+          </div>
+          <!-- Product 9 -->
+          <div class="product">
+            <div class="product-img">
+              <img
+                width="250px"
+                src="./assets/images/image-panna-cotta-desktop.jpg"
+                alt="baklava"
+              />
+              <button class="add-to-cart">
+                <img
+                  height="25px"
+                  src="./assets/images/icon-add-to-cart.svg"
+                  alt="add-to-cart"
+                />
+                Add to cart
+              </button>
+              <button class="addorremove">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrement"
+                  class="decrement"
+                />
+                <h1 class="count">1</h1>
+                <img
+                  height="19px"
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increment"
+                  class="increment"
+                />
+              </button>
+            </div>
+            <div class="info">
+              <p class="type">Panna Cotta</p>
+              <p class="title">Vanilla Panna Cotta</p>
+              <p class="price">$6.50</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cart">
+        <h1 class="display-count">
+          Your Cart (<span class="total-items">0</span>)
+        </h1>
+        <div class="orders">
+          <!-- --------- -->
+
+          <!-- --------- -->
+        </div>
+        <div class="total-cost">
+          <p>Order Total</p>
+          <h1 class="order-amount">$0</h1>
+        </div>
+        <div class="delivery-message">
+          <img
+            src="./assets/images/icon-carbon-neutral.svg"
+            alt="icon-carbon-neutral"
+          />
+
+          <p>This is a <span> carbon neutral </span> delivery</p>
+        </div>
+        <button class="confirm-order">Confirm Order</button>
+      </div>
+    </div>
+    <div class="order-modal">
+      <div class="modal-content">
+        <img
+          src="./assets/images/icon-order-confirmed.svg"
+          alt="icon-order-confirmed"
+        />
+        <h1>Order Confirmed</h1>
+        <div class="ordered-items"></div>
+        <div class="total-cost">
+          <p>Order Total</p>
+          <h1 class="order-amount">$0</h1>
+        </div>
+
+        <button class="start-new">Start new Order</button>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
